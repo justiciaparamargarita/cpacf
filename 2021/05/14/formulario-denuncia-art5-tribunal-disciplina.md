@@ -3,6 +3,7 @@ fecha: "2021-05-14"
 expediente: "CPACF"
 original_filename: "TRIB- Formulario de Denuncias Art 5 Tribunal de Disciplina.pdf"
 fecha_creacion_pdf: "2020-06-09T16:03:41-03"
+firma_digital: "no"
 ---
 
 # Formulario de Denuncias Art. 5° del Reglamento del Tribunal de Disciplina (CPACF)
