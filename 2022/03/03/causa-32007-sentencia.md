@@ -1,6 +1,8 @@
 ---
 fecha: "2022-03-03"
 expediente: "OTRAS"
+firma_digital: "no"
+fecha_creacion_pdf: "2022-03-02T16:16:38-03"
 ---
 # Causa 32007 Sentencia
 
@@ -61,14 +63,17 @@ RESUELVE:
 
 4.- Regístrese, firme que sea comuníquese al Consejo Directivo y archívese.
 
+[firma] [vh]
 Dr. Andres Iacuzzio  
 Vocal – Sala II  
 Tribunal de Disciplina  
 
+[firma] [vh]
 Dr. Alvaro E.J.F. Pérez de Castro  
 Vocal – Sala II  
 Tribunal de Disciplina  
 
+[firma] [vh]
 Dr. Maximiliano Ricciardi  
 Vocal – Sala II  
 Tribunal de Disciplina
